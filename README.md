@@ -11,7 +11,7 @@ python scripts/check_site.py
 Start-Process index.html
 ```
 
-Nguồn xuất bản dùng Deploy from a branch (main, thư mục gốc). Workflow pages-build-deployment do GitHub quản lý. Xem [minh chứng kiểm thử](evidence/main-pages.md).
+Nguồn xuất bản dùng GitHub Actions. Workflow .github/workflows/deploy.yml kiểm tra HTML, đóng gói và triển khai Pages sau khi push main. Xem [minh chứng workflow](evidence/custom-pages.md).
 
 ## So sánh hai quy trình
 
