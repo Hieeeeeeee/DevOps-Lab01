@@ -1,0 +1,23 @@
+{
+  "runs": [
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "createdAt": "2026-12-09T10:11:32Z",
+      "sha": "a001617712e424be84a0a2a29f58095cc2654210",
+      "updatedAt": "2026-12-09T10:12:13Z",
+      "url": "https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48278557947"
+    },
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "createdAt": "2026-12-09T10:17:50Z",
+      "sha": "14312c8534cf984f9c5382657f2ca4ef7314bc08",
+      "updatedAt": "2026-12-09T10:18:32Z",
+      "url": "https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48279650175"
+    }
+  ],
+  "verifiedPage": "https://hieeeeeeee.github.io/DevOps-Lab01/",
+  "httpStatus": 200,
+  "verifiedRelease": 4
+}

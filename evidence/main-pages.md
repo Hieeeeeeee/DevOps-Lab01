@@ -1,5 +1,5 @@
-# Pages từ nhánh main
+# Minh chứng GitHub Pages trên main
 
-- Main a001617 đã triển khai thành công qua [Actions 48278557947](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48278557947).
-- HTTPS trả 200, footer hiển thị Bản phát hành 3.
-- Commit tiếp theo nâng footer lên Bản phát hành 4 để kiểm tra cập nhật qua push vào main.
+- Bản phát hành 3 (a001617): [lượt Pages đầu](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48278557947) thành công, HTTPS trả 200.
+- Bản phát hành 4 (14312c8): push lên main và [lượt Pages tiếp theo](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48279650175) tự động thành công. Website trả 200 với footer mới.
+- Hai lượt dùng workflow tích hợp của GitHub Pages. [Metadata GitHub đã ghi lại](pages-main.json).
