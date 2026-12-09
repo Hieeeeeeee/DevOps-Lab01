@@ -1,6 +1,6 @@
 # Lab 01 · Portfolio và DevOps end-to-end
 
-Portfolio HTML chạy trên GitHub Pages. Workflow trên `main` chạy kiểm tra cấu trúc HTML, đóng gói trang tĩnh và triển khai artifact bằng Pages.
+Portfolio HTML chạy trên GitHub Pages. Push vào main kích hoạt lần build và triển khai. Chạy kiểm tra cấu trúc HTML trước khi push bằng lệnh dưới đây.
 
 [Website](https://hieeeeeeee.github.io/DevOps-Lab01/) · [Lịch sử CI/CD](https://github.com/Hieeeeeeee/DevOps-Lab01/actions)
 
@@ -11,7 +11,7 @@ python scripts/check_site.py
 Start-Process index.html
 ```
 
-Workflow `.github/workflows/deploy.yml` dùng runner Ubuntu tiêu chuẩn. Job build chỉ cần đọc mã nguồn. Job deploy nhận `pages: write` và `id-token: write`, rồi xuất bản đúng artifact từ job build. Nguồn Pages của repo là **GitHub Actions**.
+Nguồn xuất bản dùng Deploy from a branch (main, thư mục gốc). Workflow pages-build-deployment do GitHub quản lý. Xem [minh chứng kiểm thử](evidence/main-pages.md).
 
 ## So sánh hai quy trình
 
