@@ -1,5 +1,6 @@
 # GitHub Pages qua workflow riêng
 
-- [Lượt 48345740532](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48345740532) qua cả build và deploy cho commit b4ae2f0 trên main.
-- GitHub Pages báo built, HTTPS được bật. Kiểm tra HTTP 200 và footer Bản phát hành 4 đã qua.
-- Thay đổi tiếp theo chuyển footer sang Bản phát hành 5 để kiểm chứng triển khai khi push.
+- [Bản phát hành 4, commit b4ae2f0](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48345740532). Build và deploy thành công, trang trả HTTPS 200.
+- [Bản phát hành 5, commit 7540778](https://github.com/Hieeeeeeee/DevOps-Lab01/actions/runs/48346226159). Workflow tự chạy sau push, cả build và deploy thành công. Kiểm tra lại HTTPS 200 và footer hiển thị Bản phát hành 5.
+
+[Website](https://hieeeeeeee.github.io/DevOps-Lab01/)
